@@ -29,7 +29,7 @@ $rss_list = array(
 		'https://fmmie.jp/programs/pomie/rss2.rdf',
 		'https://fmmie.jp/programs/andojuku/rss2.rdf',
 		'https://fmmie.jp/programs/tsunagaruzikan/rss2.rdf',
-		'https://fmmie.jp/programs/talkbeyond/rss2.rdf',
+		'https://fmmie.jp/programs/mirainokatachi/rss2.rdf',
 	),
 );
 $img_ext = array(
